@@ -3,70 +3,95 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mis enlaces</title>
-<meta name="description" content="Aquí encuentras todos mis enlaces">
+<title>Descubre, mira y compra</title>
+<meta name="description" content="Videos, recetas y compras en un solo lugar">
 <link rel="apple-touch-icon" href="encabezado.webp">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: #FFF8E7;
-    color: #2D1B4E;
+    background: linear-gradient(180deg, #F3E8FF 0%, #FFF6E9 55%, #F7EBD7 100%);
+    color: #3B2566;
     min-height: 100vh;
     padding: 1.75rem 1rem 3rem;
   }
   .wrap { max-width: 560px; margin: 0 auto; }
   .hero {
     width: 100%;
-    border-radius: 1rem;
+    border-radius: 1.25rem;
     display: block;
+    box-shadow: 0 12px 30px rgba(124, 58, 237, 0.25);
+  }
+  .kicker {
+    display: inline-block;
+    margin-top: 1.5rem;
+    background: #E9D5FF;
+    color: #6D28D9;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
   }
   h1 {
-    font-size: 2.4rem;
-    line-height: 1.15;
-    font-weight: 800;
-    color: #2D1B4E;
-    margin: 1.5rem 0 1.5rem;
+    font-size: 2.6rem;
+    line-height: 1.1;
+    font-weight: 900;
+    color: #4C1D95;
+    margin: 0.9rem 0 0.6rem;
     text-align: left;
+  }
+  h1 .lila { color: #9333EA; }
+  .bajada {
+    font-size: 1.1rem;
+    line-height: 1.45;
+    color: #6B5B8F;
+    margin-bottom: 1.6rem;
   }
   .enlace {
     display: flex;
     align-items: center;
     gap: 1rem;
-    background: #4B2E83;
+    background: linear-gradient(135deg, #A855F7 0%, #7C3AED 100%);
     color: #fff;
     text-decoration: none;
-    border-radius: 1rem;
+    border-radius: 1.25rem;
     padding: 1.1rem 1.25rem;
     margin-bottom: 0.9rem;
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.28);
   }
   .enlace .icono {
     width: 56px;
     height: 56px;
     flex: 0 0 56px;
     border-radius: 0.9rem;
-    background: #7C3AED;
+    background: #FFF6E9;
+    color: #7C3AED;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 1.9rem;
+    font-weight: 800;
   }
   .enlace .texto { flex: 1; min-width: 0; }
-  .enlace .titulo { font-size: 1.35rem; font-weight: 700; line-height: 1.2; }
-  .enlace .sub { font-size: 0.95rem; color: #D8C9F5; margin-top: 0.2rem; line-height: 1.35; }
-  .enlace .flecha { font-size: 1.5rem; color: #B794F6; flex: 0 0 auto; }
+  .enlace .titulo { font-size: 1.35rem; font-weight: 800; line-height: 1.2; }
+  .enlace .sub { font-size: 0.95rem; color: #EDE9FE; margin-top: 0.2rem; line-height: 1.35; }
+  .enlace .flecha { font-size: 1.5rem; color: #F5D0FE; flex: 0 0 auto; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <img class="hero" src="encabezado.webp" alt="Compras y entretenimiento">
-  <h1>Aquí encuentras todos mis enlaces</h1>
+  <span class="kicker">Todo en un solo lugar</span>
+  <h1>¡Descubre, mira y <span class="lila">compra</span>!</h1>
+  <p class="bajada">Videos, recetas y compras en línea, a un toque de distancia.</p>
 
   <a class="enlace" href="https://facebook.com/people/Angelique-Shop/61597042070056/" target="_blank" rel="noopener">
     <span class="icono">f</span>
     <span class="texto">
       <span class="titulo">Facebook</span>
-      <span class="sub">Angelique Shop</span>
+      <span class="sub">Tienda, novedades y ofertas</span>
     </span>
     <span class="flecha">→</span>
   </a>
@@ -75,7 +100,7 @@
     <span class="icono">♪</span>
     <span class="texto">
       <span class="titulo">TikTok</span>
-      <span class="sub">@angelaugu18 — mis videos</span>
+      <span class="sub">Videos cortos para disfrutar</span>
     </span>
     <span class="flecha">→</span>
   </a>
@@ -93,16 +118,16 @@
     <span class="icono">▶</span>
     <span class="texto">
       <span class="titulo">YouTube</span>
-      <span class="sub">Sabores con Angela — recetas fáciles en inglés y español</span>
+      <span class="sub">Recetas fáciles en inglés y español</span>
     </span>
     <span class="flecha">→</span>
-  </a>
+    </a>
 
   <a class="enlace" href="https://walmrt.us/4jvT9NG" target="_blank" rel="noopener">
     <span class="icono">🛒</span>
     <span class="texto">
       <span class="titulo">Walmart</span>
-      <span class="sub">Compra en mi enlace de Walmart</span>
+      <span class="sub">Compras en línea</span>
     </span>
     <span class="flecha">→</span>
   </a>
